@@ -8,5 +8,4 @@ def solution(a, b, n):
         n = n%a
         answer += get
         n += get
-        get = 0
     return answer
