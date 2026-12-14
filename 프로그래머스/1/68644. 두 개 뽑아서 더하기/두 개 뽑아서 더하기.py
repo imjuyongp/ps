@@ -6,5 +6,5 @@ def solution(numbers):
             k = numbers[i] + numbers[j]
             if(k not in answer):
                 answer.append(k)
-    
-    return sorted(answer)
+    answer.sort()
+    return answer
