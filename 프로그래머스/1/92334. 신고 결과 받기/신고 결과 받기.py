@@ -13,7 +13,7 @@ def solution(id_list, report, k):
     # 정지 당할 사람
     banned = []
     for name in ban:
-        if(ban.get(name) >= k):
+        if(ban[name] >= k):
             banned.append(name) 
     
     for name in id_list:
@@ -22,7 +22,7 @@ def solution(id_list, report, k):
                 answer[name] += 1
     
     result = []
-    for i in answer.values():
-        result.append(i)
+    for i in answer:
+        result.append(answer[i])
     
     return result
