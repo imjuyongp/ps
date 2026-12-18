@@ -10,7 +10,7 @@ def solution(n, w, num):
     def col(k):
         t = (k-1) % w
         if(row(k) % 2 == 1): # 홀수층
-            t = w - 1 - t
+            t = w - 1 - t # 뒤집기
         return t
         
     for i in range(1,n+1):
