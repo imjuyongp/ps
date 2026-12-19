@@ -19,9 +19,9 @@ def solution(friends, gifts):
         answer = 0
         for j in friends:
             if(i == j): continue
-            if(dic[i][j] > dic[j][i]):
+            elif(dic[i][j] > dic[j][i]):
                 answer += 1
-            if(dic[i][j] == dic[j][i] and score[i] > score[j]):
+            elif(dic[i][j] == dic[j][i] and score[i] > score[j]):
                 answer += 1
         result.append(answer)
     
