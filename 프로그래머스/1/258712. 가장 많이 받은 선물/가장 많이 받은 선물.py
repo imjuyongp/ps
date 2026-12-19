@@ -1,7 +1,5 @@
 def solution(friends, gifts):
     answer = 0
-    get = 0 # 선물 받은 횟수
-    give = 0 # 선물 준 횟수
     dic = { a : { b : 0 for b in friends } for a in friends } # a가 b에게 준 횟수
     score = {a : 0 for a in friends} # 선물 지수
     
